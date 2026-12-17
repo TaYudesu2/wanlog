@@ -1,7 +1,7 @@
 
-const name="wanlog-fa73bdc34fbc0cd4"
+const name="wanlog-21d1a3dd41f2d760"
 const root=new URL(self.registration.scope).pathname
-const files=["","assets/index-DvtY_73a.css","assets/index-p--39lE-.js","breakfast.webp","cat.webp","dinner.webp","exercise.webp","lunch.webp","manifest.webmanifest","meal.webp","nunito.woff2","picnic.webp","pup.webp","snack.webp","wan-180.png","wan-192.png","wan-512.png","weight.webp","zen.woff2"].map(file=>root+file)
+const files=["","assets/index-B0p1TaXn.js","assets/index-jYM4LsAd.css","breakfast.webp","collie-180.png","collie-192.png","collie-512.png","collie.webmanifest","collie.webp","dinner.webp","exercise.webp","lunch.webp","manifest.webmanifest","meal.webp","nunito.woff2","picnic-collie.webp","picnic-pup.webp","pup.webp","snack.webp","wan-180.png","wan-192.png","wan-512.png","weight.webp","zen.woff2"].map(file=>root+file)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const store=await caches.open(name)
   await store.addAll(files.map(url=>new Request(url,{cache:'reload'})))

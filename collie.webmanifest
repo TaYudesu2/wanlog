@@ -1,0 +1,1 @@
+{"id":"./","name":"わんログ · 汪汪日记","short_name":"WanLog","display":"standalone","theme_color":"#f6f8fa","background_color":"#f6f8fa","start_url":"./?theme=collie","scope":"./","icons":[{"src":"./collie-192.png","type":"image/png","sizes":"192x192"},{"src":"./collie-512.png","type":"image/png","sizes":"512x512"}]}
