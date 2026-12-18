@@ -1,7 +1,7 @@
 
-const name="wanlog-430ce77ebb4aaa13"
+const name="wanlog-0933f66ea950b4a1"
 const root=new URL(self.registration.scope).pathname
-const files=["","assets/china-CTl0-MSe.js","assets/index-DtDG0aMj.css","assets/index-pGiljyyv.js","assets/ingredients-DIoyqTS2.js","assets/japan-DV-Idmep.js","assets/packaged-D0RFMlAR.js","assets/staples-oP7rLP41.js","assets/tea-DGSZB_MJ.js","breakfast.webp","collie-180.png","collie-192.png","collie-512.png","collie.webmanifest","collie.webp","dinner.webp","exercise.webp","lunch.webp","manifest.webmanifest","meal.webp","nunito.woff2","picnic-collie.webp","picnic-pup.webp","pup.webp","snack.webp","spring.bin","wan-180.png","wan-192.png","wan-512.png","weight.webp","zen.woff2"].map(file=>root+file)
+const files=["","assets/china-CTl0-MSe.js","assets/index-3vDd2xgl.js","assets/index-DtDG0aMj.css","assets/ingredients-DIoyqTS2.js","assets/japan-DV-Idmep.js","assets/packaged-D0RFMlAR.js","assets/staples-oP7rLP41.js","assets/tea-DGSZB_MJ.js","breakfast.webp","collie-180.png","collie-192.png","collie-512.png","collie.webmanifest","collie.webp","dinner.webp","exercise.webp","lunch.webp","manifest.webmanifest","meal.webp","nunito.woff2","picnic-collie.webp","picnic-pup.webp","pup.webp","snack.webp","spring.bin","wan-180.png","wan-192.png","wan-512.png","weight.webp","zen.woff2"].map(file=>root+file)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const store=await caches.open(name)
   await store.addAll(files.map(url=>new Request(url,{cache:'reload'})))
