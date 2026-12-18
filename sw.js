@@ -1,13 +1,13 @@
 
-const name="wanlog-51e9bb050f62bcaa"
+const name="wanlog-6af417dd0d4b70ae"
 const root=new URL(self.registration.scope).pathname
-const files=["","assets/china-CTl0-MSe.js","assets/everyday-Bu5-cL9E.js","assets/index-CFi0FMz2.js","assets/index-DT226RJR.css","assets/ingredients-DIoyqTS2.js","assets/japan-DV-Idmep.js","assets/packaged-D0RFMlAR.js","assets/staples-oP7rLP41.js","assets/tea-DGSZB_MJ.js","breakfast.webp","cheer.bin","collie-180.png","collie-192.png","collie-512.png","collie.webmanifest","collie.webp","dinner.webp","exercise.webp","lunch.webp","manifest.webmanifest","meal.webp","nunito.woff2","picnic-collie.webp","picnic-pup.webp","pup.webp","snack.webp","spring.bin","wan-180.png","wan-192.png","wan-512.png","weight.webp","zen.woff2"].map(file=>root+file)
+const files=["","assets/china-CTl0-MSe.js","assets/everyday-Bu5-cL9E.js","assets/index-BIKeR4r4.js","assets/index-CmBo5l-F.css","assets/ingredients-DIoyqTS2.js","assets/japan-DV-Idmep.js","assets/packaged-D0RFMlAR.js","assets/staples-oP7rLP41.js","assets/tea-DGSZB_MJ.js","breakfast.webp","cheer.bin","collie-180.png","collie-192.png","collie-512.png","collie.webmanifest","collie.webp","dinner.webp","exercise.webp","lunch.webp","manifest.webmanifest","meal.webp","nunito.woff2","picnic-collie.webp","picnic-pup.webp","pup.webp","snack.webp","spring.bin","wan-180.png","wan-192.png","wan-512.png","weight.webp","zen.woff2"].map(file=>root+file)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const store=await caches.open(name)
   await store.addAll(files.map(url=>new Request(url,{cache:'reload'})))
   // Do not replace a working offline copy with a stale CDN entry point.
   const shell=await store.match(root)
-  if(!shell||!(await shell.text()).includes("<meta name=\"wanlog-version\" content=\"wanlog-51e9bb050f62bcaa\">")){
+  if(!shell||!(await shell.text()).includes("<meta name=\"wanlog-version\" content=\"wanlog-6af417dd0d4b70ae\">")){
     await caches.delete(name)
     throw Error('Incomplete release')
   }
