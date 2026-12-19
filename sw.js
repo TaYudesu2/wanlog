@@ -1,13 +1,13 @@
 
-const name="wanlog-105b7dc650fa72da"
+const name="wanlog-50d7f1050b6e3108"
 const root=new URL(self.registration.scope).pathname
-const files=["","assets/china-CTl0-MSe.js","assets/everyday-Bu5-cL9E.js","assets/index-BO4Ll3Ui.js","assets/index-Bhdj2TOk.css","assets/ingredients-DIoyqTS2.js","assets/japan-DV-Idmep.js","assets/packaged-D0RFMlAR.js","assets/staples-oP7rLP41.js","assets/tea-DGSZB_MJ.js","breakfast.webp","cheer.bin","collie-180.png","collie-192.png","collie-512.png","collie.webmanifest","collie.webp","dinner.webp","exercise.webp","lunch.webp","manifest.webmanifest","meal.webp","nunito.woff2","picnic-collie.webp","picnic-pup.webp","pup.webp","snack.webp","spring.bin","wan-180.png","wan-192.png","wan-512.png","water-film-0.bin","water-film-1.bin","water-film-2.bin","water-film-3.bin","water-film-4.bin","water-film-5.bin","water-film-6.bin","water-film-7.bin","water-film-8.bin","weight.webp","zen.woff2"].map(file=>root+file)
+const files=["","assets/china-CTl0-MSe.js","assets/everyday-Bu5-cL9E.js","assets/index-Bhdj2TOk.css","assets/index-RH3l06D2.js","assets/ingredients-DIoyqTS2.js","assets/japan-DV-Idmep.js","assets/packaged-D0RFMlAR.js","assets/staples-oP7rLP41.js","assets/tea-DGSZB_MJ.js","breakfast.webp","cheer.bin","collie-180.png","collie-192.png","collie-512.png","collie.webmanifest","collie.webp","dinner.webp","exercise.webp","lunch.webp","manifest.webmanifest","meal.webp","nunito.woff2","picnic-collie.webp","picnic-pup.webp","pup.webp","snack.webp","spring.bin","wan-180.png","wan-192.png","wan-512.png","water-film-0.bin","water-film-1.bin","water-film-2.bin","water-film-3.bin","water-film-4.bin","water-film-5.bin","water-film-6.bin","water-film-7.bin","water-film-8.bin","weight.webp","zen.woff2"].map(file=>root+file)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const store=await caches.open(name)
   await store.addAll(files.map(url=>new Request(url,{cache:'reload'})))
   // Do not replace a working offline copy with a stale CDN entry point.
   const shell=await store.match(root)
-  if(!shell||!(await shell.text()).includes("<meta name=\"wanlog-version\" content=\"wanlog-105b7dc650fa72da\">")){
+  if(!shell||!(await shell.text()).includes("<meta name=\"wanlog-version\" content=\"wanlog-50d7f1050b6e3108\">")){
     await caches.delete(name)
     throw Error('Incomplete release')
   }
